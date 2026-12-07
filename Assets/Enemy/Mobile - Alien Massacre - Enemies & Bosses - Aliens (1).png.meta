@@ -1,0 +1,4981 @@
+fileFormatVersion: 2
+guid: 2c8513bf90bcb6c4a80f3c1ba00f1a5e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7208180643338258852
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_0
+  - first:
+      213: 3261190962210770075
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_1
+  - first:
+      213: 3738543932732136782
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_2
+  - first:
+      213: 699378290664450766
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_3
+  - first:
+      213: -801607520087598659
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_4
+  - first:
+      213: -4811395523573354969
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_5
+  - first:
+      213: 8534213367694209471
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_6
+  - first:
+      213: -943380376208029815
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_7
+  - first:
+      213: 5145450718128259798
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_8
+  - first:
+      213: -5714058163354348687
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_9
+  - first:
+      213: -3426951473261695214
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_10
+  - first:
+      213: -8428347276835803925
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_11
+  - first:
+      213: 105404962652596487
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_12
+  - first:
+      213: -6872927315222634242
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_13
+  - first:
+      213: -4251153702740998521
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_14
+  - first:
+      213: 8196194629948109296
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_15
+  - first:
+      213: -21971566874818998
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_16
+  - first:
+      213: 2853135206656248168
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_17
+  - first:
+      213: -8002332692270269922
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_18
+  - first:
+      213: 5476289752552512435
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_19
+  - first:
+      213: 5740091608671444117
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_20
+  - first:
+      213: -2206956620434949931
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_21
+  - first:
+      213: 4152449220611874882
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_22
+  - first:
+      213: -6274050532784537006
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_23
+  - first:
+      213: -4866086847340897412
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_24
+  - first:
+      213: -5953843197180806342
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_25
+  - first:
+      213: -707900974770566709
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_26
+  - first:
+      213: 6251169292239442832
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_27
+  - first:
+      213: -5896634502349710312
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_28
+  - first:
+      213: 3255657059063063504
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_29
+  - first:
+      213: -8382882230777864797
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_30
+  - first:
+      213: 5361931290267605730
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_31
+  - first:
+      213: -3231026606988346067
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_32
+  - first:
+      213: 1645464585502375742
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_33
+  - first:
+      213: -3070885414668838329
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_34
+  - first:
+      213: -8732620656607151204
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_35
+  - first:
+      213: 4291005464808965063
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_36
+  - first:
+      213: 5128024626655382138
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_37
+  - first:
+      213: 1968563111700093392
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_38
+  - first:
+      213: -8213660826520225317
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_39
+  - first:
+      213: -1243443872837738999
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_40
+  - first:
+      213: -5856324546836834009
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_41
+  - first:
+      213: 5311151298454473927
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_42
+  - first:
+      213: 1882673125271405761
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_43
+  - first:
+      213: -2003271690246990472
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_44
+  - first:
+      213: 2178574600747144861
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_45
+  - first:
+      213: -7788330712155620185
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_46
+  - first:
+      213: -1349599478835442496
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_47
+  - first:
+      213: 2738914247637721209
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_48
+  - first:
+      213: 5137211813187741872
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_49
+  - first:
+      213: -7311622606850811139
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_50
+  - first:
+      213: -2174239025599536499
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_51
+  - first:
+      213: 1796336330040143765
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_52
+  - first:
+      213: -990901041766685505
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_53
+  - first:
+      213: -2631597822952584474
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_54
+  - first:
+      213: 1395730040547650504
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_55
+  - first:
+      213: 1095171468961310077
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_56
+  - first:
+      213: 1923168411136391131
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_57
+  - first:
+      213: -4024660698624336638
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_58
+  - first:
+      213: 9067096491979194360
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_59
+  - first:
+      213: -6587423377172829966
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_60
+  - first:
+      213: -5841443774878058767
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_61
+  - first:
+      213: 4889394033009752695
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_62
+  - first:
+      213: 6587155506664321713
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_63
+  - first:
+      213: -6299485133168621055
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_64
+  - first:
+      213: 6467822186387224927
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_65
+  - first:
+      213: 3890913364463452980
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_66
+  - first:
+      213: -4576770037852876170
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_67
+  - first:
+      213: -4364876394807324014
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_68
+  - first:
+      213: -6090767126029017880
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_69
+  - first:
+      213: 7924218663080082080
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_70
+  - first:
+      213: -2904700448456160465
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_71
+  - first:
+      213: 7541387539728369874
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_72
+  - first:
+      213: -5646000017246882544
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_73
+  - first:
+      213: -644066764264173238
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_74
+  - first:
+      213: -5998713497670231786
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_75
+  - first:
+      213: -5574354314303690963
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_76
+  - first:
+      213: -2442809444399217356
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_77
+  - first:
+      213: 5845658522934291576
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_78
+  - first:
+      213: -4542714243607822471
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_79
+  - first:
+      213: -5026426108109031627
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_80
+  - first:
+      213: -869863501826273077
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_81
+  - first:
+      213: -6660914217789604269
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_82
+  - first:
+      213: 3567185397897844056
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_83
+  - first:
+      213: 4410811976863241681
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_84
+  - first:
+      213: 7845305999776470978
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_85
+  - first:
+      213: 151568459605574179
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_86
+  - first:
+      213: 4866770793971040875
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_87
+  - first:
+      213: -2731432696283112984
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_88
+  - first:
+      213: -4723757635302910303
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_89
+  - first:
+      213: -3836212391353920162
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_90
+  - first:
+      213: -5201977427620751398
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_91
+  - first:
+      213: 8110273300253290537
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_92
+  - first:
+      213: -2119277676806728227
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_93
+  - first:
+      213: 34682425314919395
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_94
+  - first:
+      213: -4268527346500126188
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_95
+  - first:
+      213: -8941812593041985851
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_96
+  - first:
+      213: -4038054043442945200
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_97
+  - first:
+      213: -4182422168463170581
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_98
+  - first:
+      213: 1647476151604227144
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_99
+  - first:
+      213: 4651469284965384446
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_100
+  - first:
+      213: -8824574475868029824
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_101
+  - first:
+      213: -3771153744927093074
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_102
+  - first:
+      213: -4736942589663420855
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_103
+  - first:
+      213: -2595529961101364386
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_104
+  - first:
+      213: -6195458740733256262
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_105
+  - first:
+      213: -4992088954430726994
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_106
+  - first:
+      213: 1246070411676359372
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_107
+  - first:
+      213: 1699441626703185048
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_108
+  - first:
+      213: -5873770157816085349
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_109
+  - first:
+      213: -3350757161607205793
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_110
+  - first:
+      213: 6763945131806008598
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_111
+  - first:
+      213: 4733722809480088605
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_112
+  - first:
+      213: 516712028048327683
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_113
+  - first:
+      213: -7666187063161890794
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_114
+  - first:
+      213: -6145858074371768718
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_115
+  - first:
+      213: -9134676645822174379
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_116
+  - first:
+      213: -4530015798660213066
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_117
+  - first:
+      213: -2863250981432447146
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_118
+  - first:
+      213: -2605867508463379462
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_119
+  - first:
+      213: 580583703296297262
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_120
+  - first:
+      213: -8373576241457378844
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_121
+  - first:
+      213: 6279477993650241261
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_122
+  - first:
+      213: 8929729914611749347
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_123
+  - first:
+      213: -4771277349076787910
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_124
+  - first:
+      213: -8111980184513744774
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_125
+  - first:
+      213: -2593188284429147338
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_126
+  - first:
+      213: 2351009391390266501
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_127
+  - first:
+      213: 2387130991575664451
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_128
+  - first:
+      213: 7041687092233067584
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_129
+  - first:
+      213: 1491103521639511248
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_130
+  - first:
+      213: 478743159186768561
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_131
+  - first:
+      213: -4865055999605712476
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_132
+  - first:
+      213: -5001385578468672551
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_133
+  - first:
+      213: -930764955759957695
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_134
+  - first:
+      213: -6404897556826395993
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_135
+  - first:
+      213: 6069766538808627856
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_136
+  - first:
+      213: -6541637447746662158
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_137
+  - first:
+      213: -4027479434378803867
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_138
+  - first:
+      213: -3328320720780718667
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_139
+  - first:
+      213: -6917012233473944409
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_140
+  - first:
+      213: 4544578443236495423
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_141
+  - first:
+      213: 9103634428630953640
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_142
+  - first:
+      213: -455710320457899040
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_143
+  - first:
+      213: 3959283796738292840
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_144
+  - first:
+      213: 4283364487199452064
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_145
+  - first:
+      213: -3530732900941762050
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_146
+  - first:
+      213: 2029145478372487839
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_147
+  - first:
+      213: -7422710264236158631
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_148
+  - first:
+      213: -4711969913676795594
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_149
+  - first:
+      213: -5434376373723545751
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_150
+  - first:
+      213: 2308496358651610343
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_151
+  - first:
+      213: -5934269361355015715
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_152
+  - first:
+      213: 2984388759204746994
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_153
+  - first:
+      213: -227308323286563340
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_154
+  - first:
+      213: -4062769375211065526
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_155
+  - first:
+      213: 2293464984010039841
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_156
+  - first:
+      213: -4999809464688161002
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_157
+  - first:
+      213: -4813237735049688067
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_158
+  - first:
+      213: 6592680823930041647
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_159
+  - first:
+      213: 9212523312988489051
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_160
+  - first:
+      213: -1502454844773816460
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_161
+  - first:
+      213: 4767154496824995360
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_162
+  - first:
+      213: 254429576598197366
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_163
+  - first:
+      213: -2062479538625630103
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_164
+  - first:
+      213: -1549492236158073023
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_165
+  - first:
+      213: -3896288683736164294
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_166
+  - first:
+      213: 7861318148689248428
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_167
+  - first:
+      213: 152571343943836269
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_168
+  - first:
+      213: 3119205409960164039
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_169
+  - first:
+      213: 6406263630303574953
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_170
+  - first:
+      213: 5280278488440883364
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_171
+  - first:
+      213: 6383247532276136174
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_172
+  - first:
+      213: 4986806944741906230
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_173
+  - first:
+      213: 6914889733093208010
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_174
+  - first:
+      213: 149234672160188664
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_175
+  - first:
+      213: -2206339634677516543
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_176
+  - first:
+      213: 2922507082678679619
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_177
+  - first:
+      213: 5934043381815756958
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_178
+  - first:
+      213: 6679598490504201566
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_179
+  - first:
+      213: 6958273111586052658
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_180
+  - first:
+      213: -1778226889223957961
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_181
+  - first:
+      213: 8267028607868577469
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_182
+  - first:
+      213: 1985797091037000335
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_183
+  - first:
+      213: 5289446339808682129
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_184
+  - first:
+      213: -1517863543394468282
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_185
+  - first:
+      213: 9064672181465125230
+    second: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_186
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 331
+        width: 90
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a90603ca1a980460800000000000000
+      internalID: 7208180643338258852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_1
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 339
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c894fc6e3124d20800000000000000
+      internalID: 3261190962210770075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_2
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 333
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4dd0bf26e9f1e330800000000000000
+      internalID: 3738543932732136782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_3
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 331
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecaaca299d0b4b900800000000000000
+      internalID: 699378290664450766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_4
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 328
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db995e3253e10e4f0800000000000000
+      internalID: -801607520087598659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_5
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 327
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e618f534d7a3db0800000000000000
+      internalID: -4811395523573354969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_6
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 327
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1bdca77dd9f6670800000000000000
+      internalID: 8534213367694209471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_7
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 327
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987cb0ccb8078e2f0800000000000000
+      internalID: -943380376208029815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_8
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 327
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d240579a20586740800000000000000
+      internalID: 5145450718128259798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_9
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 327
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173d753ff5693b0b0800000000000000
+      internalID: -5714058163354348687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_10
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 327
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f2cb5bac50170d0800000000000000
+      internalID: -3426951473261695214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_11
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 327
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec22989ece780b80800000000000000
+      internalID: -8428347276835803925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_12
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 328
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709a87c4149767100800000000000000
+      internalID: 105404962652596487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_13
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 327
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0631965057e90a0800000000000000
+      internalID: -6872927315222634242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_14
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 327
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786498e1b3ed005c0800000000000000
+      internalID: -4251153702740998521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_15
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 328
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f17504379bbeb170800000000000000
+      internalID: 8196194629948109296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_16
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 348
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a468441f9f0f1bff0800000000000000
+      internalID: -21971566874818998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_17
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 346
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86908e89a5f589720800000000000000
+      internalID: 2853135206656248168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_18
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 348
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a3cb680d002f090800000000000000
+      internalID: -8002332692270269922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_19
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 346
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb110ce380bffb40800000000000000
+      internalID: 5476289752552512435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_20
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 348
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cdf01e7e6e8af40800000000000000
+      internalID: 5740091608671444117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_21
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 348
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8374c85a05f51e0800000000000000
+      internalID: -2206956620434949931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_22
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 348
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2402b66c09670a930800000000000000
+      internalID: 4152449220611874882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_23
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 348
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252078228481ee8a0800000000000000
+      internalID: -6274050532784537006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_24
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 348
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b9b024bcf287cb0800000000000000
+      internalID: -4866086847340897412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 299
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b79af2823bf5da0800000000000000
+      internalID: -5953843197180806342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_26
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 299
+        width: 54
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9c5a660d70d26f0800000000000000
+      internalID: -707900974770566709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_27
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 305
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09313c6e95d90c650800000000000000
+      internalID: 6251169292239442832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_28
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 304
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c122d6922fa2ea0800000000000000
+      internalID: -5896634502349710312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_29
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 299
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d362f398da6e2d20800000000000000
+      internalID: 3255657059063063504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_30
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 296
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad1d8886050aab80800000000000000
+      internalID: -8382882230777864797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_31
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 295
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ead37a8918696a40800000000000000
+      internalID: 5361931290267605730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_32
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 295
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dbf9e6b661923d0800000000000000
+      internalID: -3231026606988346067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_33
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 297
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fba5d825dd5d610800000000000000
+      internalID: 1645464585502375742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_34
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 295
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a5cb05cf50265d0800000000000000
+      internalID: -3070885414668838329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_35
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 295
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b31bcb7cf7fc680800000000000000
+      internalID: -8732620656607151204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_36
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 295
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3c23b4cb6bc8b30800000000000000
+      internalID: 4291005464808965063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_37
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 295
+        width: 52
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7acf3f7a376a2740800000000000000
+      internalID: 5128024626655382138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_38
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 295
+        width: 54
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d952de58bdb15b10800000000000000
+      internalID: 1968563111700093392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_39
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 295
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd978b10ff6330e80800000000000000
+      internalID: -8213660826520225317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ede5db2666ebee0800000000000000
+      internalID: -1243443872837738999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_41
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 275
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729d3605ad72abea0800000000000000
+      internalID: -5856324546836834009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_42
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 272
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cccbbc57fff4b940800000000000000
+      internalID: 5311151298454473927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_43
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 282
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c40afb8b39902a10800000000000000
+      internalID: 1882673125271405761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_44
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 272
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8755b32f203f234e0800000000000000
+      internalID: -2003271690246990472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_45
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 264
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96d83a8e0adb3e10800000000000000
+      internalID: 2178574600747144861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_46
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 264
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acf2bc4b7a4ae390800000000000000
+      internalID: -7788330712155620185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_47
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 264
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc06faac62454de0800000000000000
+      internalID: -1349599478835442496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_48
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 264
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970e3b03ff3920620800000000000000
+      internalID: 2738914247637721209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_49
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 264
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8eefc0dea0b4740800000000000000
+      internalID: 5137211813187741872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_50
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 264
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa11fa4af5e78a90800000000000000
+      internalID: -7311622606850811139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_51
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 264
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d822956302d83d1e0800000000000000
+      internalID: -2174239025599536499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_52
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 265
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59feb21ff5edde810800000000000000
+      internalID: 1796336330040143765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_53
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 264
+        width: 57
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4aee5a0cc9f32f0800000000000000
+      internalID: -990901041766685505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_54
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 265
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea483b09bfaa7bd0800000000000000
+      internalID: -2631597822952584474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_55
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 265
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb2f25b311ae5310800000000000000
+      internalID: 1395730040547650504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 250
+        width: 60
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75e49706a4d23f00800000000000000
+      internalID: 1095171468961310077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_57
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 254
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd779050b7770ba10800000000000000
+      internalID: 1923168411136391131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_58
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 250
+        width: 41
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d550d0b688528c0800000000000000
+      internalID: -4024660698624336638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_59
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 256
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff3c9c483cc4dd70800000000000000
+      internalID: 9067096491979194360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_60
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 254
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f862821755c494a0800000000000000
+      internalID: -6587423377172829966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_61
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 254
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6f9f606d50feea0800000000000000
+      internalID: -5841443774878058767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_62
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 256
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77af578c7fd9ad340800000000000000
+      internalID: 4889394033009752695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_63
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 256
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b23cf678074a6b50800000000000000
+      internalID: 6587155506664321713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_64
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 256
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a41a1c5abb398a0800000000000000
+      internalID: -6299485133168621055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_65
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 254
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f593002b20252c950800000000000000
+      internalID: 6467822186387224927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_66
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 241
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4330aac071d4ff530800000000000000
+      internalID: 3890913364463452980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_67
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 241
+        width: 40
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672d02b36eb0c70c0800000000000000
+      internalID: -4576770037852876170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_68
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 242
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29295078b08dc63c0800000000000000
+      internalID: -4364876394807324014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_69
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 241
+        width: 40
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecd963b19f397ba0800000000000000
+      internalID: -6090767126029017880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_70
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 241
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aab867c3ea78fd60800000000000000
+      internalID: 7924218663080082080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_71
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 241
+        width: 40
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b4ad6f45e60b7d0800000000000000
+      internalID: -2904700448456160465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_72
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 241
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8011be20468a860800000000000000
+      internalID: 7541387539728369874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_73
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 241
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015762ae5e065a1b0800000000000000
+      internalID: -5646000017246882544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_74
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 241
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a411668b0b0df07f0800000000000000
+      internalID: -644066764264173238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_75
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 247
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619560e3bd940cca0800000000000000
+      internalID: -5998713497670231786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_76
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 247
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2723cb094ae3a2b0800000000000000
+      internalID: -5574354314303690963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_77
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 247
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4358d9cb0c5691ed0800000000000000
+      internalID: -2442809444399217356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_78
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 247
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cabb97473ff1150800000000000000
+      internalID: 5845658522934291576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_79
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 245
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ff5a9b67905f0c0800000000000000
+      internalID: -4542714243607822471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_80
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 203
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5377968f51c8e3ab0800000000000000
+      internalID: -5026426108109031627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_81
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 201
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0519af0cf9de3f0800000000000000
+      internalID: -869863501826273077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_82
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 203
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e3d495fcdaf83a0800000000000000
+      internalID: -6660914217789604269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_83
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 202
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85559a93830318130800000000000000
+      internalID: 3567185397897844056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_84
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 203
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5d8fb9f1a563d30800000000000000
+      internalID: 4410811976863241681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_85
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 201
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7dae69d3020ec60800000000000000
+      internalID: 7845305999776470978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_86
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 201
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32281f106ba7a1200800000000000000
+      internalID: 151568459605574179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_87
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 201
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62c3e9704e3a8340800000000000000
+      internalID: 4866770793971040875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_88
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 201
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9582a3f60081ad0800000000000000
+      internalID: -2731432696283112984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_89
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 201
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a61bbe4577d17eb0800000000000000
+      internalID: -4723757635302910303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_90
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 201
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55d56ab72903cac0800000000000000
+      internalID: -3836212391353920162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_91
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 201
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad79011471ddec7b0800000000000000
+      internalID: -5201977427620751398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_92
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 166
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920bee4b89a7d8070800000000000000
+      internalID: 8110273300253290537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_93
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 166
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5158d6e20d692e0800000000000000
+      internalID: -2119277676806728227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_94
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 166
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e348d86b773b7000800000000000000
+      internalID: 34682425314919395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_95
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 166
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ab1d57ef423c4c0800000000000000
+      internalID: -4268527346500126188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_96
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 136
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce2e9782dc48e380800000000000000
+      internalID: -8941812593041985851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_97
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 166
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053e0c4fd33f5f7c0800000000000000
+      internalID: -4038054043442945200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_98
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 166
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3a80c723d05f5c0800000000000000
+      internalID: -4182422168463170581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_99
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 166
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c2c48c4d20dd610800000000000000
+      internalID: 1647476151604227144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_100
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 166
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0800e8ba65d8040800000000000000
+      internalID: 4651469284965384446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_101
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 166
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c38efc440d88580800000000000000
+      internalID: -8824574475868029824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_102
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 166
+        width: 55
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae8c3046ab2aabc0800000000000000
+      internalID: -3771153744927093074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_103
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 166
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e51b5efcff24eb0800000000000000
+      internalID: -4736942589663420855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_104
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 135
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e537ba88043dafbd0800000000000000
+      internalID: -2595529961101364386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_105
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 135
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd510aa91f450aa0800000000000000
+      internalID: -6195458740733256262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_106
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 137
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac51009b8988bab0800000000000000
+      internalID: -4992088954430726994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_107
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 137
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca181dff6eea4110800000000000000
+      internalID: 1246070411676359372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_108
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 135
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894c72cc721a59710800000000000000
+      internalID: 1699441626703185048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_109
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 136
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94051b792d2c7ea0800000000000000
+      internalID: -5873770157816085349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_110
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 136
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c6ec55d18bf71d0800000000000000
+      internalID: -3350757161607205793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_111
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 135
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615a78da24c5edd50800000000000000
+      internalID: 6763945131806008598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_112
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 136
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c893c90df81b140800000000000000
+      internalID: 4733722809480088605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_113
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 136
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3040ef21adabb2700800000000000000
+      internalID: 516712028048327683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_114
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 135
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6185a86bb7b3c9590800000000000000
+      internalID: -7666187063161890794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_115
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 133
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27eba1db4a685baa0800000000000000
+      internalID: -6145858074371768718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_116
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 109
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b66bbfcfb1b3180800000000000000
+      internalID: -9134676645822174379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_117
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 109
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b653f5d1a62221c0800000000000000
+      internalID: -4530015798660213066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_118
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 109
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f2eec0760b348d0800000000000000
+      internalID: -2863250981432447146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_119
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 109
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbde4abe4916dbd0800000000000000
+      internalID: -2605867508463379462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_120
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 109
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e294b555dc5ae0800800000000000000
+      internalID: 580583703296297262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_121
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 109
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9484406c41bcb80800000000000000
+      internalID: -8373576241457378844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_122
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 109
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deeb76217ff252750800000000000000
+      internalID: 6279477993650241261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_123
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 109
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1dc9cab06cceb70800000000000000
+      internalID: 8929729914611749347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_124
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 109
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d1963c78409cdb0800000000000000
+      internalID: -4771277349076787910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_125
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 109
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70fc0550057c6f80800000000000000
+      internalID: -8111980184513744774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_126
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 109
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63365ee9ef4230cd0800000000000000
+      internalID: -2593188284429147338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_127
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 109
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5849c65d59670a020800000000000000
+      internalID: 2351009391390266501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_128
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 116
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34781314dfac02120800000000000000
+      internalID: 2387130991575664451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_129
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 116
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c51081a1919b160800000000000000
+      internalID: 7041687092233067584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_130
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 116
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d438a2b0c671b410800000000000000
+      internalID: 1491103521639511248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_131
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 124
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2c9f5ed56d4a600800000000000000
+      internalID: 478743159186768561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_132
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 122
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a95e133859db7cb0800000000000000
+      internalID: -4865055999605712476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_133
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 124
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbfc9a9052879ab0800000000000000
+      internalID: -5001385578468672551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_134
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 122
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149ab8244324513f0800000000000000
+      internalID: -930764955759957695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_135
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 122
+        width: 39
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa689e4b9b3d17a0800000000000000
+      internalID: -6404897556826395993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_136
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 122
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0929d3f02842c3450800000000000000
+      internalID: 6069766538808627856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_137
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 116
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0daad766f6735a0800000000000000
+      internalID: -6541637447746662158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_138
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 116
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56509adfac48b18c0800000000000000
+      internalID: -4027479434378803867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_139
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 116
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd0b4b40fd6fc1d0800000000000000
+      internalID: -3328320720780718667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_140
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 114
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a411c48506d100a0800000000000000
+      internalID: -6917012233473944409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_141
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 112
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3052031406911f30800000000000000
+      internalID: 4544578443236495423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_142
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 112
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae609b974b965e70800000000000000
+      internalID: 9103634428630953640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_143
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 112
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3a0a4c0edfca9f0800000000000000
+      internalID: -455710320457899040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_144
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 112
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cbb8dc2a332f630800000000000000
+      internalID: 3959283796738292840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_145
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 112
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abeb0f8e41917b30800000000000000
+      internalID: 4283364487199452064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_146
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 110
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1f49a1221500fc0800000000000000
+      internalID: -3530732900941762050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_147
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 110
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f927bfbcf09f82c10800000000000000
+      internalID: 2029145478372487839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_148
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 111
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951de85875c3df890800000000000000
+      internalID: -7422710264236158631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_149
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 109
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63177fe1458bb9eb0800000000000000
+      internalID: -4711969913676795594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_150
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 112
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fbe6c0b773594b0800000000000000
+      internalID: -5434376373723545751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_151
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 111
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e446be053d690020800000000000000
+      internalID: 2308496358651610343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_152
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 112
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd933faf47d35ada0800000000000000
+      internalID: -5934269361355015715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_153
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 109
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f65118b3cdaa6920800000000000000
+      internalID: 2984388759204746994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_154
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 57
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5c308c84078dcf0800000000000000
+      internalID: -227308323286563340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_155
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 56
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f653a57c42e97c0800000000000000
+      internalID: -4062769375211065526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_156
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 56
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12227bc604604df10800000000000000
+      internalID: 2293464984010039841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_157
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 56
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f40a038cb1d9ab0800000000000000
+      internalID: -4999809464688161002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_158
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 56
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb8bd618c1f33db0800000000000000
+      internalID: -4813237735049688067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_159
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 56
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2531e3a748ed7b50800000000000000
+      internalID: 6592680823930041647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_160
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 56
+        width: 59
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b550fa3a42579df70800000000000000
+      internalID: 9212523312988489051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_161
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 56
+        width: 59
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477213e6745362be0800000000000000
+      internalID: -1502454844773816460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_162
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 56
+        width: 59
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ee8a4e1c5582240800000000000000
+      internalID: 4767154496824995360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_163
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 56
+        width: 59
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6741d751a5ae78300800000000000000
+      internalID: 254429576598197366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_164
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 56
+        width: 59
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96035bf79c99063e0800000000000000
+      internalID: -2062479538625630103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_165
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 56
+        width: 58
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147829155091f7ae0800000000000000
+      internalID: -1549492236158073023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_166
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 3
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a381887e51a9de9c0800000000000000
+      internalID: -3896288683736164294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_167
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 0
+        width: 52
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca044f68433091d60800000000000000
+      internalID: 7861318148689248428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_168
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d622da634da0e1200800000000000000
+      internalID: 152571343943836269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_169
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2
+        width: 50
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7caf62a4bc4a94b20800000000000000
+      internalID: 3119205409960164039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_170
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 0
+        width: 58
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abbfb574de97e850800000000000000
+      internalID: 6406263630303574953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_171
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 61
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8c7a22f41574940800000000000000
+      internalID: 5280278488440883364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_172
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 0
+        width: 58
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee835ba8fc9d59850800000000000000
+      internalID: 6383247532276136174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_173
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 0
+        width: 61
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637dac8be72b43540800000000000000
+      internalID: 4986806944741906230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_174
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 42
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf240a539f96ff50800000000000000
+      internalID: 6914889733093208010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_175
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 30
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8a746c420321200800000000000000
+      internalID: 149234672160188664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_176
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 30
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1077e2dbac18161e0800000000000000
+      internalID: -2206339634677516543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_177
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 30
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34830a425b4de8820800000000000000
+      internalID: 2922507082678679619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_178
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 30
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98c2ee0405f95250800000000000000
+      internalID: 5934043381815756958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_179
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 28
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e550db4ef63b2bc50800000000000000
+      internalID: 6679598490504201566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_180
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 5
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a1d3a4780c09060800000000000000
+      internalID: 6958273111586052658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_181
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 5
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73212c1d0187257e0800000000000000
+      internalID: -1778226889223957961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_182
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6afffd7b26ab270800000000000000
+      internalID: 8267028607868577469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_183
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82b34fdee7fe8b10800000000000000
+      internalID: 1985797091037000335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_184
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 5
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19069cedb63e76940800000000000000
+      internalID: 5289446339808682129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_185
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ef47636277feae0800000000000000
+      internalID: -1517863543394468282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_186
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 3
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e611895825f2ccd70800000000000000
+      internalID: 9064672181465125230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_0: 7208180643338258852
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_1: 3261190962210770075
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_10: -3426951473261695214
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_100: 4651469284965384446
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_101: -8824574475868029824
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_102: -3771153744927093074
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_103: -4736942589663420855
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_104: -2595529961101364386
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_105: -6195458740733256262
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_106: -4992088954430726994
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_107: 1246070411676359372
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_108: 1699441626703185048
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_109: -5873770157816085349
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_11: -8428347276835803925
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_110: -3350757161607205793
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_111: 6763945131806008598
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_112: 4733722809480088605
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_113: 516712028048327683
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_114: -7666187063161890794
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_115: -6145858074371768718
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_116: -9134676645822174379
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_117: -4530015798660213066
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_118: -2863250981432447146
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_119: -2605867508463379462
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_12: 105404962652596487
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_120: 580583703296297262
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_121: -8373576241457378844
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_122: 6279477993650241261
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_123: 8929729914611749347
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_124: -4771277349076787910
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_125: -8111980184513744774
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_126: -2593188284429147338
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_127: 2351009391390266501
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_128: 2387130991575664451
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_129: 7041687092233067584
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_13: -6872927315222634242
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_130: 1491103521639511248
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_131: 478743159186768561
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_132: -4865055999605712476
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_133: -5001385578468672551
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_134: -930764955759957695
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_135: -6404897556826395993
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_136: 6069766538808627856
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_137: -6541637447746662158
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_138: -4027479434378803867
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_139: -3328320720780718667
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_14: -4251153702740998521
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_140: -6917012233473944409
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_141: 4544578443236495423
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_142: 9103634428630953640
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_143: -455710320457899040
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_144: 3959283796738292840
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_145: 4283364487199452064
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_146: -3530732900941762050
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_147: 2029145478372487839
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_148: -7422710264236158631
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_149: -4711969913676795594
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_15: 8196194629948109296
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_150: -5434376373723545751
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_151: 2308496358651610343
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_152: -5934269361355015715
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_153: 2984388759204746994
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_154: -227308323286563340
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_155: -4062769375211065526
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_156: 2293464984010039841
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_157: -4999809464688161002
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_158: -4813237735049688067
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_159: 6592680823930041647
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_16: -21971566874818998
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_160: 9212523312988489051
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_161: -1502454844773816460
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_162: 4767154496824995360
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_163: 254429576598197366
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_164: -2062479538625630103
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_165: -1549492236158073023
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_166: -3896288683736164294
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_167: 7861318148689248428
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_168: 152571343943836269
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_169: 3119205409960164039
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_17: 2853135206656248168
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_170: 6406263630303574953
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_171: 5280278488440883364
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_172: 6383247532276136174
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_173: 4986806944741906230
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_174: 6914889733093208010
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_175: 149234672160188664
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_176: -2206339634677516543
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_177: 2922507082678679619
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_178: 5934043381815756958
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_179: 6679598490504201566
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_18: -8002332692270269922
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_180: 6958273111586052658
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_181: -1778226889223957961
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_182: 8267028607868577469
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_183: 1985797091037000335
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_184: 5289446339808682129
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_185: -1517863543394468282
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_186: 9064672181465125230
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_19: 5476289752552512435
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_2: 3738543932732136782
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_20: 5740091608671444117
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_21: -2206956620434949931
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_22: 4152449220611874882
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_23: -6274050532784537006
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_24: -4866086847340897412
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_25: -5953843197180806342
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_26: -707900974770566709
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_27: 6251169292239442832
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_28: -5896634502349710312
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_29: 3255657059063063504
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_3: 699378290664450766
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_30: -8382882230777864797
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_31: 5361931290267605730
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_32: -3231026606988346067
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_33: 1645464585502375742
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_34: -3070885414668838329
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_35: -8732620656607151204
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_36: 4291005464808965063
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_37: 5128024626655382138
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_38: 1968563111700093392
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_39: -8213660826520225317
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_4: -801607520087598659
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_40: -1243443872837738999
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_41: -5856324546836834009
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_42: 5311151298454473927
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_43: 1882673125271405761
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_44: -2003271690246990472
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_45: 2178574600747144861
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_46: -7788330712155620185
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_47: -1349599478835442496
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_48: 2738914247637721209
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_49: 5137211813187741872
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_5: -4811395523573354969
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_50: -7311622606850811139
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_51: -2174239025599536499
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_52: 1796336330040143765
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_53: -990901041766685505
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_54: -2631597822952584474
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_55: 1395730040547650504
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_56: 1095171468961310077
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_57: 1923168411136391131
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_58: -4024660698624336638
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_59: 9067096491979194360
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_6: 8534213367694209471
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_60: -6587423377172829966
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_61: -5841443774878058767
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_62: 4889394033009752695
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_63: 6587155506664321713
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_64: -6299485133168621055
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_65: 6467822186387224927
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_66: 3890913364463452980
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_67: -4576770037852876170
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_68: -4364876394807324014
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_69: -6090767126029017880
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_7: -943380376208029815
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_70: 7924218663080082080
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_71: -2904700448456160465
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_72: 7541387539728369874
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_73: -5646000017246882544
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_74: -644066764264173238
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_75: -5998713497670231786
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_76: -5574354314303690963
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_77: -2442809444399217356
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_78: 5845658522934291576
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_79: -4542714243607822471
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_8: 5145450718128259798
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_80: -5026426108109031627
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_81: -869863501826273077
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_82: -6660914217789604269
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_83: 3567185397897844056
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_84: 4410811976863241681
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_85: 7845305999776470978
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_86: 151568459605574179
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_87: 4866770793971040875
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_88: -2731432696283112984
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_89: -4723757635302910303
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_9: -5714058163354348687
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_90: -3836212391353920162
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_91: -5201977427620751398
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_92: 8110273300253290537
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_93: -2119277676806728227
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_94: 34682425314919395
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_95: -4268527346500126188
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_96: -8941812593041985851
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_97: -4038054043442945200
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_98: -4182422168463170581
+      Mobile - Alien Massacre - Enemies & Bosses - Aliens (1)_99: 1647476151604227144
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
