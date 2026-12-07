@@ -67,6 +67,7 @@
   <ItemGroup>
     <Compile Include="Assets\Player\TwinBee.cs" />
     <Compile Include="Assets\Disparo\Disparo.cs" />
+    <Compile Include="Assets\Enemy\PruebaParaGit.cs" />
     <Compile Include="Assets\Enemy\Enemigo.cs" />
     <Compile Include="Assets\Enemy\InstanciadorDeEnemigos.cs" />
   </ItemGroup>
