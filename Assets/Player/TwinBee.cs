@@ -7,12 +7,15 @@ public class TwinBee : MonoBehaviour
     [Header("Disparos")]
     [SerializeField] GameObject disparoPrefab;
     [SerializeField] Transform posicionDisparo;
+    [SerializeField] private float ratioDisparo;
 
 
     [Header("InputActions")]
     [SerializeField] InputActionReference Move;
     [SerializeField] InputActionReference Shoot;
     [SerializeField] InputActionReference Bomb;
+
+    private float temporizador = 0.5f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
@@ -45,12 +48,20 @@ public class TwinBee : MonoBehaviour
     void Update()
     {
         //transform.position += (Vector3)(rawMovement * 10f) * Time.deltaTime;
+        temporizador += 1 * Time.deltaTime;
 
-        if (mustShoot) 
+
+        if (mustShoot && temporizador > ratioDisparo)
         {
             mustShoot = false;
             Instantiate(disparoPrefab, posicionDisparo.position, Quaternion.identity);
+            temporizador = 0;
         }
+
+        float xClamped = Mathf.Clamp(transform.position.x, -8.5f, 8.5f);
+        float yClamped = Mathf.Clamp(transform.position.y, -4.5f, 4.5f);
+        transform.position = new Vector3(xClamped, yClamped, 0);
+     
     }
 
     private void FixedUpdate()
