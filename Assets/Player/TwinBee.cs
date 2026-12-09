@@ -1,4 +1,5 @@
 using System;
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -8,14 +9,17 @@ public class TwinBee : MonoBehaviour
     [SerializeField] GameObject disparoPrefab;
     [SerializeField] Transform posicionDisparo;
     [SerializeField] private float ratioDisparo;
-
+    private float temporizador = 0.5f;
 
     [Header("InputActions")]
     [SerializeField] InputActionReference Move;
     [SerializeField] InputActionReference Shoot;
     [SerializeField] InputActionReference Bomb;
 
-    private float temporizador = 0.5f;
+    private float vidaPlayer = 100;
+
+    [SerializeField] private TextMeshProUGUI porcentajeVida;
+    
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
@@ -41,7 +45,7 @@ public class TwinBee : MonoBehaviour
 
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
@@ -92,5 +96,22 @@ public class TwinBee : MonoBehaviour
     private void OnShoot(InputAction.CallbackContext obj)
     {
         mustShoot = true;
+    }
+
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("DisparoEnemigo") || collision.gameObject.CompareTag("Enemigo"))
+        {
+            vidaPlayer -= 10;
+            Destroy(collision.gameObject);
+
+
+            if (vidaPlayer <= 0)
+            {
+                Destroy(this.gameObject);
+            }
+
+        }
     }
 }

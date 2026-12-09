@@ -5,6 +5,10 @@ TagManager:
   serializedVersion: 3
   tags:
   - Spawner #1
+  - DisparoPlayer
+  - DisparoEnemigo
+  - Enemigo
+  - Jugador
   layers:
   - Default
   - TransparentFX

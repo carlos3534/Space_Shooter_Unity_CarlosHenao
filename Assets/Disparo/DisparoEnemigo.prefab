@@ -13,8 +13,8 @@ GameObject:
   - component: {fileID: 5744168521597351844}
   - component: {fileID: 3315992423737355236}
   m_Layer: 0
-  m_Name: Disparo 1
-  m_TagString: Untagged
+  m_Name: DisparoEnemigo
+  m_TagString: DisparoEnemigo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -47,8 +47,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c74b861cd9b1bdb47a12962c0dcfc49a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Disparo
-  speed: -20
+  speed: -7
   disparoVida: 5
+  ratioDisparoE: 0
 --- !u!70 &5744168521597351844
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -125,7 +126,7 @@ GameObject:
   - component: {fileID: 3801149070198404942}
   m_Layer: 0
   m_Name: Bala
-  m_TagString: Untagged
+  m_TagString: DisparoEnemigo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -216,7 +217,7 @@ GameObject:
   - component: {fileID: 5364003052938878550}
   m_Layer: 0
   m_Name: Visuales
-  m_TagString: Untagged
+  m_TagString: DisparoEnemigo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

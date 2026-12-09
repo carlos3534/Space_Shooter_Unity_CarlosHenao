@@ -1,4 +1,5 @@
 using System.Collections;
+using TMPro;
 using UnityEngine;
 
 public class Instanciador : MonoBehaviour
@@ -9,6 +10,8 @@ public class Instanciador : MonoBehaviour
     [SerializeField] Transform topLeft;
     [SerializeField] Transform bottomRight;
 
+    [SerializeField] private TextMeshProUGUI textoNiveles;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -17,17 +20,29 @@ public class Instanciador : MonoBehaviour
 
     IEnumerator InstantiateCoroutine()
     {
-        while (true)
+        for (int niveles = 0; niveles < 5; niveles++)
         {
-            yield return new WaitForSeconds(3f);
-            float randX = Random.Range(topLeft.position.x, bottomRight.position.x);
-            float randY = Random.Range(topLeft.position.y, bottomRight.position.y);
+            for (int oleadas = 0; oleadas < 3; oleadas++)
+            {
+                textoNiveles.text = "Nivel " + (niveles + 1) + "-" + "Oleada " + (oleadas + 1);
+                yield return new WaitForSeconds(3f);
+                textoNiveles.text = "";
 
-            Vector3 instantiationPosition = new Vector3(randX, randY, 0f);
+                for (int enemigos = 0; enemigos < 10; enemigos++)
+                {
 
-            Instantiate(enemyPrefab, instantiationPosition, Quaternion.identity);
+                    yield return new WaitForSeconds(0.5f);
+                    float randX = Random.Range(topLeft.position.x, bottomRight.position.x);
+                    float randY = Random.Range(topLeft.position.y, bottomRight.position.y);
+
+                    Vector3 instantiationPosition = new Vector3(randX, randY, 0f);
+
+                    Instantiate(enemyPrefab, instantiationPosition, Quaternion.identity);
+
+                }
+                yield return new WaitForSeconds(6f);
+            }
         }
-
     }
 
     // Update is called once per frame

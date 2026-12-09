@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.Video;
 
 public class Enemigo : MonoBehaviour
 {
@@ -26,15 +27,39 @@ public class Enemigo : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        Destroy(gameObject);
+        if (collision.gameObject.CompareTag("DisparoPlayer") )
+        {
+            enemigoVida -= 10;
+            Destroy(collision.gameObject);
+
+            if (enemigoVida <= 0)
+            {
+                Destroy(this.gameObject);
+            }
+        }
+
+        if (collision.gameObject.CompareTag("Jugador"))
+        {
+            enemigoVida -= 10;
+
+            if (enemigoVida <= 0)
+            {
+                Destroy(this.gameObject);
+            }
+        }
     }
 
     IEnumerator SpawnDisparos()
     {
-        for (int i = 0; i < 5; i++)
+        /**for (int i = 0; i < 5; i++)
+        {
+
+        }**/
+
+        while (true)
         {
             Instantiate(disparoPrefab, SpawnPoint.transform.position, Quaternion.identity);
-            yield return new WaitForSeconds(1f);
+            yield return new WaitForSeconds(2f);
         }
     }
 }
