@@ -34,6 +34,7 @@ public class Enemigo : MonoBehaviour
 
             if (enemigoVida <= 0)
             {
+                GetComponent<AsignadorDePuntos>().contadorPuntuacion();
                 Destroy(this.gameObject);
             }
         }

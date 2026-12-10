@@ -44,6 +44,7 @@ GameObject:
   - component: {fileID: 5675718181118933451}
   - component: {fileID: 6162946337623482448}
   - component: {fileID: 8710016569976983706}
+  - component: {fileID: 8057873473327519835}
   m_Layer: 0
   m_Name: Player
   m_TagString: Jugador
@@ -145,6 +146,8 @@ MonoBehaviour:
   Move: {fileID: -4014471136697316243, guid: 35049170e6d6e0b48a1fe0175ce1f552, type: 3}
   Shoot: {fileID: 6523369092756715836, guid: 35049170e6d6e0b48a1fe0175ce1f552, type: 3}
   Bomb: {fileID: -1000258123023578123, guid: 35049170e6d6e0b48a1fe0175ce1f552, type: 3}
+  vidaPlayer: 100
+  porcentajeVida: {fileID: 0}
 --- !u!58 &6162946337623482448
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -208,3 +211,18 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &8057873473327519835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7742902710211908596}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9416c9c078432f4fba508b6243eac82, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: "Assembly-CSharp::Puntuaci\xF3n"
+  cambioPuntaje:
+    m_PersistentCalls:
+      m_Calls: []

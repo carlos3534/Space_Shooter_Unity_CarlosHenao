@@ -67,12 +67,16 @@
   <ItemGroup>
     <Compile Include="Assets\Player\TwinBee.cs" />
     <Compile Include="Assets\Disparo\Disparo.cs" />
+    <Compile Include="Assets\Scripts\Puntaje.cs" />
     <Compile Include="Assets\Player\PlayerMovement.cs" />
     <Compile Include="Assets\Player\BarraVida.cs" />
     <Compile Include="Assets\Scenes\PausarJuego.cs" />
     <Compile Include="Assets\Scenes\Menus.cs" />
+    <Compile Include="Assets\Scripts\AsignadorDePuntos.cs" />
+    <Compile Include="Assets\Player\GameManager.cs" />
     <Compile Include="Assets\BackGround\Parallax.cs" />
     <Compile Include="Assets\Enemy\Enemigo.cs" />
+    <Compile Include="Assets\Scripts\PuntuacionControlador.cs" />
     <Compile Include="Assets\Enemy\InstanciadorDeEnemigos.cs" />
   </ItemGroup>
   <ItemGroup>

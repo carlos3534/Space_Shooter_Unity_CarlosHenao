@@ -21,7 +21,6 @@ public class PausarJuego : MonoBehaviour
 
     private void Start()
     {
-        // Estado inicial: juego corriendo y menú oculto
         Reanudar();
     }
 
@@ -49,7 +48,7 @@ public class PausarJuego : MonoBehaviour
 
     public void MainMenu()
     {
-        Time.timeScale = 1; // importante: si no, el menú principal queda congelado
+        Time.timeScale = 1;
         SceneManager.LoadScene("MainMenu");
     }
 }

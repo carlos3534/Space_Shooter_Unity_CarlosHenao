@@ -110,6 +110,11 @@ public class TwinBee : MonoBehaviour
             if (vidaPlayer <= 0)
             {
                 Destroy(this.gameObject);
+
+                if (GameManager.Instance != null)
+                {
+                    GameManager.Instance.GameOver();
+                }
             }
 
         }
