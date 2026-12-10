@@ -19,6 +19,8 @@ public class TwinBee : MonoBehaviour
     public float vidaPlayer = 100;
 
     [SerializeField] private TextMeshProUGUI porcentajeVida;
+
+    public PlayerSoundController playerSoundController;
     
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -58,6 +60,7 @@ public class TwinBee : MonoBehaviour
         if (mustShoot && temporizador > ratioDisparo)
         {
             mustShoot = false;
+            playerSoundController.playDisparo();
             Instantiate(disparoPrefab, posicionDisparo.position, Quaternion.identity);
             temporizador = 0;
         }
@@ -109,12 +112,17 @@ public class TwinBee : MonoBehaviour
 
             if (vidaPlayer <= 0)
             {
+                playerSoundController.playMuerte();
                 Destroy(this.gameObject);
 
                 if (GameManager.Instance != null)
                 {
                     GameManager.Instance.GameOver();
                 }
+            }
+            else
+            {
+                playerSoundController.playDaño();
             }
 
         }

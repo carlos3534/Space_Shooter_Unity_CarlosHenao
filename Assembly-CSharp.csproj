@@ -71,6 +71,7 @@
     <Compile Include="Assets\Player\PlayerMovement.cs" />
     <Compile Include="Assets\Player\BarraVida.cs" />
     <Compile Include="Assets\Scenes\PausarJuego.cs" />
+    <Compile Include="Assets\Player\PlayerSoundController.cs" />
     <Compile Include="Assets\Scenes\Menus.cs" />
     <Compile Include="Assets\Scripts\AsignadorDePuntos.cs" />
     <Compile Include="Assets\Player\GameManager.cs" />
