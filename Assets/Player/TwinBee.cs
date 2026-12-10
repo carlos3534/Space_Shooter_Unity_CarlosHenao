@@ -16,7 +16,7 @@ public class TwinBee : MonoBehaviour
     [SerializeField] InputActionReference Shoot;
     [SerializeField] InputActionReference Bomb;
 
-    private float vidaPlayer = 100;
+    public float vidaPlayer = 100;
 
     [SerializeField] private TextMeshProUGUI porcentajeVida;
     
