@@ -46,7 +46,7 @@ GameObject:
   - component: {fileID: 5602251044049618324}
   m_Layer: 0
   m_Name: EnemigoHunter
-  m_TagString: Untagged
+  m_TagString: Enemigo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -225,7 +225,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -869863501826273077, guid: 2c8513bf90bcb6c4a80f3c1ba00f1a5e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

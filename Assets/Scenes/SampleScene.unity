@@ -1826,7 +1826,7 @@ AudioSource:
   m_PlayOnAwake: 1
   m_Volume: 0.164
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -3539,6 +3539,26 @@ PrefabInstance:
       propertyPath: textoNiveles
       value: 
       objectReference: {fileID: 539619429}
+    - target: {fileID: 5072855279757949214, guid: 9950cff191a531546874417fc923109f, type: 3}
+      propertyPath: enemyPrefab.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5072855279757949214, guid: 9950cff191a531546874417fc923109f, type: 3}
+      propertyPath: 'enemyPrefab.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8236251104874382014, guid: 855297c523da91241963f01ebbc29c1f, type: 3}
+    - target: {fileID: 5072855279757949214, guid: 9950cff191a531546874417fc923109f, type: 3}
+      propertyPath: 'enemyPrefab.Array.data[1]'
+      value: 
+      objectReference: {fileID: 3583301358080285163, guid: f0c40d26d4e9b7f4e9568028887da55d, type: 3}
+    - target: {fileID: 5072855279757949214, guid: 9950cff191a531546874417fc923109f, type: 3}
+      propertyPath: 'enemyPrefab.Array.data[2]'
+      value: 
+      objectReference: {fileID: 3434830358947365947, guid: ecae92ed1fba5304d900e387d2aef937, type: 3}
+    - target: {fileID: 5072855279757949214, guid: 9950cff191a531546874417fc923109f, type: 3}
+      propertyPath: 'enemyPrefab.Array.data[3]'
+      value: 
+      objectReference: {fileID: 713729203278527353, guid: 988bbd1a0acd8cc49bb1c47aba1b741c, type: 3}
     - target: {fileID: 8696074058990390104, guid: 9950cff191a531546874417fc923109f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.75648

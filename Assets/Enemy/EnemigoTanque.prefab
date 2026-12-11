@@ -11,9 +11,10 @@ GameObject:
   - component: {fileID: 7305315608934273108}
   - component: {fileID: 5037141035923382376}
   - component: {fileID: 2772021520503203291}
+  - component: {fileID: 8719289267690363061}
   m_Layer: 0
   m_Name: EnemigoTanque
-  m_TagString: Untagged
+  m_TagString: Enemigo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -98,6 +99,21 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 0.5, y: 0.0001}
   m_Direction: 0
+--- !u!114 &8719289267690363061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 713729203278527353}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0844f8679ac39d4893be85b0bdd26d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemigoTanque
+  enemigoVelocidad: -10
+  enemigoVida: 50
+  enemySoundController: {fileID: 0}
 --- !u!1 &4561945155072097864
 GameObject:
   m_ObjectHideFlags: 0
@@ -177,7 +193,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -227308323286563340, guid: 2c8513bf90bcb6c4a80f3c1ba00f1a5e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

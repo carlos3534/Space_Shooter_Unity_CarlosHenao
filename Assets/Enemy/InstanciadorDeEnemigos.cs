@@ -22,7 +22,7 @@ public class Instanciador : MonoBehaviour
     {
         for (int niveles = 0; niveles < 7; niveles++)
         {
-            for (int oleadas = 0; oleadas < 3; oleadas++)
+            for (int oleadas = 0; oleadas < 1; oleadas++)
             {
                 textoNiveles.text = "Nivel " + (niveles + 1) + "-" + "Oleada " + (oleadas + 1);
                 yield return new WaitForSeconds(3f);

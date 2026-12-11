@@ -46,9 +46,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 60c972b1a2f93ed42be5548b108d287c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Instanciador
-  enemyPrefab: {fileID: 8236251104874382014, guid: 855297c523da91241963f01ebbc29c1f, type: 3}
+  enemyPrefab:
+  - {fileID: 8236251104874382014, guid: 855297c523da91241963f01ebbc29c1f, type: 3}
+  - {fileID: 3434830358947365947, guid: ecae92ed1fba5304d900e387d2aef937, type: 3}
+  - {fileID: 713729203278527353, guid: 988bbd1a0acd8cc49bb1c47aba1b741c, type: 3}
+  - {fileID: 3583301358080285163, guid: f0c40d26d4e9b7f4e9568028887da55d, type: 3}
   topLeft: {fileID: 354299312760457171}
   bottomRight: {fileID: 1343201316701692387}
+  textoNiveles: {fileID: 0}
 --- !u!1 &4744874138669501241
 GameObject:
   m_ObjectHideFlags: 0
