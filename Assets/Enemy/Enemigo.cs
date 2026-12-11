@@ -10,6 +10,8 @@ public class Enemigo : MonoBehaviour
     [SerializeField] private GameObject disparoPrefab;
     [SerializeField] private GameObject SpawnPoint;
 
+    public EnemySoundController enemySoundController;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -52,11 +54,6 @@ public class Enemigo : MonoBehaviour
 
     IEnumerator SpawnDisparos()
     {
-        /**for (int i = 0; i < 5; i++)
-        {
-
-        }**/
-
         while (true)
         {
             Instantiate(disparoPrefab, SpawnPoint.transform.position, Quaternion.identity);

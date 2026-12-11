@@ -5,7 +5,7 @@ using UnityEngine;
 public class Instanciador : MonoBehaviour
 {
 
-    [SerializeField] GameObject enemyPrefab;
+    [SerializeField] GameObject[] enemyPrefab;
 
     [SerializeField] Transform topLeft;
     [SerializeField] Transform bottomRight;
@@ -20,7 +20,7 @@ public class Instanciador : MonoBehaviour
 
     IEnumerator InstantiateCoroutine()
     {
-        for (int niveles = 0; niveles < 5; niveles++)
+        for (int niveles = 0; niveles < 7; niveles++)
         {
             for (int oleadas = 0; oleadas < 3; oleadas++)
             {
@@ -28,7 +28,7 @@ public class Instanciador : MonoBehaviour
                 yield return new WaitForSeconds(3f);
                 textoNiveles.text = "";
 
-                for (int enemigos = 0; enemigos < 10; enemigos++)
+                for (int enemigos = 0; enemigos < 20; enemigos++)
                 {
 
                     yield return new WaitForSeconds(0.5f);
@@ -37,7 +37,10 @@ public class Instanciador : MonoBehaviour
 
                     Vector3 instantiationPosition = new Vector3(randX, randY, 0f);
 
-                    Instantiate(enemyPrefab, instantiationPosition, Quaternion.identity);
+                    int maxIndice = Mathf.Min(niveles + 1, enemyPrefab.Length);
+                    GameObject prefabElegido = enemyPrefab[Random.Range(0, maxIndice)];
+
+                    Instantiate(prefabElegido, instantiationPosition, Quaternion.identity);
 
                 }
                 yield return new WaitForSeconds(6f);
